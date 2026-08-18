@@ -1,4 +1,3 @@
-I'm a DevOps engineer based in Budapest. I work on cloud infrastructure,
-Kubernetes clusters, and internal tooling — mostly on Azure and AWS.
+# Kovács Marcell
 
-me@kovacsmar.dev
+DevOps Engineer
